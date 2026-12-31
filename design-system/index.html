@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NxtWave Academy design system</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="academy.css">
+  <style>
+    body { margin: 0; background: #eef1f8; }
+    .ds { max-width: 1120px; margin: 0 auto; padding: 40px 16px 96px; }
+    .ds-hero h1 { margin: 8px 0; font-size: 40px; line-height: 48px; }
+    .ds-hero p { max-width: 640px; margin: 0; color: #475569; }
+    .ds-block { margin-top: 40px; }
+    .ds-label { margin: 0 0 12px; color: #64748b; font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+    .ds-panel { padding: 24px; border: 1px solid #e2e8f0; border-radius: 20px; background: #fff; }
+    .ds-swatches, .ds-type { display: grid; gap: 12px; }
+    .ds-swatches { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    .ds-swatch { height: 64px; border: 1px solid #e2e8f0; border-radius: 12px; }
+    .ds-swatches figcaption, .ds-note { margin-top: 6px; color: #64748b; font-size: 12px; line-height: 16px; }
+    .ds-swatches figure { margin: 0; }
+    .ds-scale { display: flex; flex-direction: column; gap: 8px; }
+    @media (max-width: 767px) {
+      .ds-hero h1 { font-size: 28px; line-height: 36px; }
+      .ds-swatches { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .ds-panel { padding: 16px; }
+    }
+  </style>
+</head>
+<body class="nw">
+  <div class="ds">
+    <header class="ds-hero">
+      <p class="nw-eyebrow">NxtWave Academy</p>
+      <h1 class="nw-h2">Design system</h1>
+      <p class="nw-lede">Tokens and components taken from the live Academy page. Paste the design-system embed once, then paste a section embed anywhere on the page.</p>
+    </header>
+
+    <section class="ds-block" id="color">
+      <h2 class="ds-label">Color</h2>
+      <div class="ds-swatches">
+        <figure><div class="ds-swatch" style="background:#002eff"></div><figcaption>Blue<br>#002EFF</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#4f46e5"></div><figcaption>Indigo<br>#4F46E5</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#1a1a2e"></div><figcaption>Ink<br>#1A1A2E</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#334155"></div><figcaption>Body<br>#334155</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#64748b"></div><figcaption>Muted<br>#64748B</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#1d293b"></div><figcaption>Navy<br>#1D293B</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#a855f7"></div><figcaption>Purple<br>#A855F7</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#f2c14e"></div><figcaption>Star<br>#F2C14E</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#25d366"></div><figcaption>WhatsApp<br>#25D366</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:linear-gradient(90deg,#e3e0ff,#f0eeff)"></div><figcaption>Lilac<br>#E3E0FF</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#e2e8f0"></div><figcaption>Line<br>#E2E8F0</figcaption></figure>
+        <figure><div class="ds-swatch" style="background:#f4f6ff"></div><figcaption>Canvas<br>#F4F6FF</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="ds-block" id="type">
+      <h2 class="ds-label">Type</h2>
+      <div class="ds-panel ds-scale">
+        <p class="nw-h1">Become a Highly-paid <span class="nw-accent">Gen AI Engineer</span></p>
+        <h2 class="nw-h2">Your College Is Preparing You for <span class="nw-accent">Careers That Don't Exist</span></h2>
+        <h3 class="nw-h3">Live instructor-led classes</h3>
+        <p class="nw-lede">Inter is already loaded on the Academy page. Display is 58/78, section titles are 36/48, body is 16/24.</p>
+        <p class="nw-kicker">Next batch starting this week</p>
+      </div>
+    </section>
+
+    <section class="ds-block" id="buttons">
+      <h2 class="ds-label">Buttons</h2>
+      <div class="ds-panel">
+        <div class="nw-row nw-actions">
+          <a id="academy-apply-now" class="nw-btn nw-btn-primary track-button" href="#apply">Apply Now</a>
+          <a id="academy-apply-now-arrow" class="nw-btn nw-btn-primary nw-btn-pulse track-button" href="#apply">
+            Apply Now
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0a12 12 0 1 0 .001 24A12 12 0 0 0 12 0Zm5.768 12.552-4.418 4.361c-.498.492-1.35.143-1.35-.552V13H7a1 1 0 0 1 0-2h5.008V7.639c0-.695.852-1.044 1.35-.552l4.418 4.361a.78.78 0 0 1 0 1.104Z"/></svg>
+          </a>
+          <a id="academy-explore-curriculum" class="nw-btn nw-btn-secondary track-button" href="#curriculum">Explore Curriculum</a>
+          <a id="academy-join-live-session" class="nw-btn nw-btn-secondary track-button" href="#live-session">Join Free Live Session</a>
+          <a id="academy-chat-whatsapp" class="nw-btn nw-btn-whatsapp track-button" href="#whatsapp">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.04 2C6.58 2 2.15 6.4 2.15 11.83c0 1.74.46 3.44 1.34 4.94L2 22l5.39-1.4a10 10 0 0 0 4.65 1.18h.01c5.46 0 9.89-4.4 9.89-9.83C21.94 6.4 17.5 2 12.04 2Zm5.76 13.95c-.24.68-1.4 1.3-1.94 1.38-.5.08-1.12.11-1.81-.11-.42-.14-.95-.31-1.64-.6-2.88-1.24-4.76-4.14-4.9-4.33-.14-.19-1.16-1.54-1.16-2.94s.73-2.08 1-2.37c.24-.26.64-.38 1.02-.38h.37c.12 0 .28-.04.44.34.16.4.56 1.37.61 1.47.05.1.08.22.02.36-.06.14-.1.22-.19.34-.1.12-.2.26-.29.35-.1.1-.2.2-.08.39.11.19.5.82 1.07 1.33.74.66 1.36.86 1.55.96.19.1.3.08.41-.05.11-.13.48-.56.61-.75.13-.19.26-.16.44-.1.18.07 1.16.55 1.36.65.2.1.33.14.38.22.05.08.05.47-.19 1.15Z"/></svg>
+            Chat with us
+          </a>
+          <a id="academy-view-curriculum" class="nw-btn nw-btn-ghost track-button" href="#curriculum">View curriculum</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ds-block" id="content">
+      <h2 class="ds-label">Content</h2>
+      <div class="nw-canvas" style="border-radius:20px;overflow:hidden">
+        <div class="nw-announce">ccbp.in is now officially nxtwave.in</div>
+        <div class="nw-section">
+          <div class="nw-stack-lg" style="max-width:640px">
+            <p class="nw-eyebrow">Exclusively for 1st &amp; 2nd Year Students</p>
+            <h2 class="nw-h1">Become a Highly-paid <span class="nw-accent">Applied AI Engineer</span></h2>
+            <ul class="nw-list">
+              <li>50+ Real-world AI Projects</li>
+              <li>Learn from IITians &amp; MAANG Professionals</li>
+              <li>End-to-End Placement Support</li>
+            </ul>
+            <div class="nw-rating">
+              <span class="nw-stars" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                <svg viewBox="0 0 24 24"><path fill="currentColor" d="M12 17.27 18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z" opacity=".35"/></svg>
+              </span>
+              <p class="nw-rating-label"><strong>4.7/5</strong> | 4 Lakh+ Ratings</p>
+            </div>
+            <div class="nw-proof">
+              <div class="nw-avatars" aria-hidden="true"><span>A</span><span>K</span><span>R</span></div>
+              <p>Join 36,000+ Students Preparing for Top-tech AI Careers</p>
+            </div>
+            <p class="nw-kicker">Next Batch Starting This Week</p>
+            <div class="nw-chips">
+              <span class="nw-chip">Python</span>
+              <span class="nw-chip">React</span>
+              <span class="nw-chip nw-chip-soft">GenAI</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ds-block" id="stats">
+      <h2 class="ds-label">Stats</h2>
+      <div class="nw-stats" role="list">
+        <div class="nw-stat" role="listitem"><div class="nw-stat-label">Companies Network</div><div class="nw-stat-value">3000+</div></div>
+        <div class="nw-stat" role="listitem"><div class="nw-stat-label">Highest Package</div><div class="nw-stat-value">₹37 LPA</div></div>
+        <div class="nw-stat" role="listitem"><div class="nw-stat-label">Internship Opportunities</div><div class="nw-stat-value">Up to 6</div></div>
+      </div>
+    </section>
+
+    <section class="ds-block" id="cards">
+      <h2 class="ds-label">Cards</h2>
+      <div class="nw-grid-3">
+        <article class="nw-card">
+          <div class="nw-card-media" role="img" aria-label="Project preview"></div>
+          <p class="nw-kicker">PRISM · Smart City</p>
+          <h3 class="nw-h3">NalaWatch</h3>
+          <p>An AI command center that turns drainage sensor data into emergency dispatches.</p>
+          <div class="nw-chips"><span class="nw-chip">GIS</span><span class="nw-chip">Gemini</span></div>
+          <a id="academy-view-project-nalawatch" class="nw-btn nw-btn-line nw-btn-block track-button" href="#project-nalawatch">View full project</a>
+        </article>
+        <article class="nw-card">
+          <h3 class="nw-h3">GenAI Powered Applied AI Engineer</h3>
+          <ul class="nw-meta">
+            <li>Open roles <strong>80K+ globally</strong></li>
+            <li>Salary range <strong>₹8–30 LPA</strong></li>
+            <li>Courses <strong>36</strong></li>
+          </ul>
+          <a id="academy-explore-roadmap-applied-ai" class="nw-btn nw-btn-primary nw-btn-block track-button" href="#roadmap-applied-ai">Explore roadmap</a>
+          <a id="academy-notify-role-data-analyst" class="nw-btn nw-btn-secondary nw-btn-block track-button" href="#notify-data-analyst">Notify me</a>
+        </article>
+        <article class="nw-card">
+          <blockquote class="nw-quote">From knowing nothing about tech to cracking interviews, the structured learning turned rejections into results.</blockquote>
+          <div class="nw-person"><strong>Bharath Kumar Padira</strong><span>Software Engineer 1</span></div>
+          <a id="academy-read-student-story" class="nw-btn nw-btn-ghost track-button" href="#student-story">Read story</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="ds-block" id="tabs">
+      <h2 class="ds-label">Tabs</h2>
+      <div class="ds-panel nw-stack-lg">
+        <div data-nw-tabs>
+          <div class="nw-segment-list" role="tablist" aria-label="Career platform">
+            <button type="button" class="nw-segment-btn is-active" id="academy-tab-learning" role="tab" aria-selected="true" data-nw-tab="learning">Learning</button>
+            <button type="button" class="nw-segment-btn" id="academy-tab-placement" role="tab" aria-selected="false" tabindex="-1" data-nw-tab="placement">Placement Support</button>
+            <button type="button" class="nw-segment-btn" id="academy-tab-certificates" role="tab" aria-selected="false" tabindex="-1" data-nw-tab="certificates">Certificates</button>
+          </div>
+          <div class="nw-panel nw-panel-card is-active" role="tabpanel" data-nw-panel="learning">
+            <h3>Cutting-edge curriculum</h3>
+            <p>Built with insights from MAANG engineers, with projects, quizzes, and a mentor on call.</p>
+          </div>
+          <div class="nw-panel nw-panel-card" role="tabpanel" data-nw-panel="placement" hidden>
+            <h3>Crack high-paying AI roles</h3>
+            <p>Portfolio reviews, unlimited AI mock interviews, and end-to-end placement support.</p>
+          </div>
+          <div class="nw-panel nw-panel-card" role="tabpanel" data-nw-panel="certificates" hidden>
+            <h3>Prove your skills</h3>
+            <p>Skill certificates and a placement-ready credential that hiring teams already recognise.</p>
+          </div>
+        </div>
+
+        <div data-nw-tabs>
+          <div class="nw-levels" role="tablist" aria-label="Curriculum levels">
+            <button type="button" class="nw-level is-active" id="academy-level-1" role="tab" aria-selected="true" data-nw-tab="level-1">Level 1</button>
+            <button type="button" class="nw-level" id="academy-level-2" role="tab" aria-selected="false" tabindex="-1" data-nw-tab="level-2">Level 2</button>
+            <button type="button" class="nw-level" id="academy-level-3" role="tab" aria-selected="false" tabindex="-1" data-nw-tab="level-3">Level 3</button>
+          </div>
+          <div class="nw-panel nw-panel-card is-active" role="tabpanel" data-nw-panel="level-1">
+            <h3>Start with AI basics</h3>
+            <p>HTML, CSS, JavaScript, Python, and generative AI foundations.</p>
+          </div>
+          <div class="nw-panel nw-panel-card" role="tabpanel" data-nw-panel="level-2" hidden>
+            <h3>Build LLM apps</h3>
+            <p>React, SQL, and applications powered by large language models.</p>
+          </div>
+          <div class="nw-panel nw-panel-card" role="tabpanel" data-nw-panel="level-3" hidden>
+            <h3>Master agentic AI</h3>
+            <p>Node.js, advanced DSA, and autonomous multi-agent workflows.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ds-block" id="accordion">
+      <h2 class="ds-label">Accordion</h2>
+      <div class="ds-panel">
+        <div class="nw-acc" data-nw-acc>
+          <div class="nw-acc-item is-open">
+            <button type="button" class="nw-acc-trigger" id="academy-faq-batch" aria-expanded="true">
+              When does the next batch start?
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nw-acc-panel"><div class="nw-acc-panel-inner"><p>A new batch opens this week. Apply to hold a seat and get the live session schedule.</p></div></div>
+          </div>
+          <div class="nw-acc-item">
+            <button type="button" class="nw-acc-trigger" id="academy-faq-internships" aria-expanded="false">
+              Are internships included?
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nw-acc-panel"><div class="nw-acc-panel-inner"><p>Students can take up to six internship opportunities while they are still in college.</p></div></div>
+          </div>
+          <div class="nw-acc-item">
+            <button type="button" class="nw-acc-trigger" id="academy-faq-college" aria-expanded="false">
+              Can I learn alongside college?
+              <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 7.5 10 12.5 15 7.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="nw-acc-panel"><div class="nw-acc-panel-inner"><p>Live classes are scheduled so they do not clash with college timings.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ds-block" id="comparison">
+      <h2 class="ds-label">Comparison</h2>
+      <div class="nw-compare">
+        <article class="nw-compare-col">
+          <h3>Traditional college</h3>
+          <ul>
+            <li><span class="nw-mark nw-mark-no" aria-hidden="true">–</span> Salary band of ₹3–5 LPA</li>
+            <li><span class="nw-mark nw-mark-no" aria-hidden="true">–</span> Old software curriculum</li>
+            <li><span class="nw-mark nw-mark-no" aria-hidden="true">–</span> No placement support</li>
+          </ul>
+        </article>
+        <article class="nw-compare-col is-brand">
+          <h3 class="nw-accent">NxtWave Academy</h3>
+          <ul>
+            <li><span class="nw-mark nw-mark-yes" aria-hidden="true">+</span> Packages up to ₹37 LPA</li>
+            <li><span class="nw-mark nw-mark-yes" aria-hidden="true">+</span> 15–25 real industry projects</li>
+            <li><span class="nw-mark nw-mark-yes" aria-hidden="true">+</span> End-to-end placement support</li>
+          </ul>
+          <a id="academy-compare-apply-now" class="nw-btn nw-btn-primary track-button" href="#apply">Apply Now</a>
+        </article>
+      </div>
+    </section>
+  </div>
+  <script src="academy.js"></script>
+  <script>
+    if (location.hash === "#verify") {
+      var level = document.getElementById("academy-level-2");
+      var faq = document.getElementById("academy-faq-internships");
+      if (level) level.click();
+      if (faq) faq.click();
+    }
+  </script>
+</body>
+</html>

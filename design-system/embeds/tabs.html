@@ -1,0 +1,46 @@
+<!-- Segmented tabs and level tabs. Requires academy.js from the design-system embed. -->
+<div class="nw">
+  <div class="nw-section">
+    <div class="nw-container nw-stack-lg">
+      <div data-nw-tabs>
+        <div class="nw-segment-list" role="tablist" aria-label="Career platform">
+          <button type="button" class="nw-segment-btn is-active" id="academy-tab-learning" role="tab" aria-selected="true" data-nw-tab="learning">Learning</button>
+          <button type="button" class="nw-segment-btn" id="academy-tab-placement" role="tab" aria-selected="false" tabindex="-1" data-nw-tab="placement">Placement Support</button>
+          <button type="button" class="nw-segment-btn" id="academy-tab-certificates" role="tab" aria-selected="false" tabindex="-1" data-nw-tab="certificates">Certificates</button>
+        </div>
+        <div class="nw-panel nw-panel-card is-active" role="tabpanel" data-nw-panel="learning">
+          <h3>Cutting-edge curriculum</h3>
+          <p>Built with insights from MAANG engineers, with projects, quizzes, and a mentor on call.</p>
+        </div>
+        <div class="nw-panel nw-panel-card" role="tabpanel" data-nw-panel="placement" hidden>
+          <h3>Crack high-paying AI roles</h3>
+          <p>Portfolio reviews, unlimited AI mock interviews, and end-to-end placement support.</p>
+        </div>
+        <div class="nw-panel nw-panel-card" role="tabpanel" data-nw-panel="certificates" hidden>
+          <h3>Prove your skills</h3>
+          <p>Skill certificates and a placement-ready credential that hiring teams already recognise.</p>
+        </div>
+      </div>
+
+      <div data-nw-tabs>
+        <div class="nw-levels" role="tablist" aria-label="Curriculum levels">
+          <button type="button" class="nw-level is-active" id="academy-level-1" role="tab" aria-selected="true" data-nw-tab="level-1">Level 1</button>
+          <button type="button" class="nw-level" id="academy-level-2" role="tab" aria-selected="false" tabindex="-1" data-nw-tab="level-2">Level 2</button>
+          <button type="button" class="nw-level" id="academy-level-3" role="tab" aria-selected="false" tabindex="-1" data-nw-tab="level-3">Level 3</button>
+        </div>
+        <div class="nw-panel nw-panel-card is-active" role="tabpanel" data-nw-panel="level-1">
+          <h3>Start with AI basics</h3>
+          <p>HTML, CSS, JavaScript, Python, and generative AI foundations.</p>
+        </div>
+        <div class="nw-panel nw-panel-card" role="tabpanel" data-nw-panel="level-2" hidden>
+          <h3>Build LLM apps</h3>
+          <p>React, SQL, and applications powered by large language models.</p>
+        </div>
+        <div class="nw-panel nw-panel-card" role="tabpanel" data-nw-panel="level-3" hidden>
+          <h3>Master agentic AI</h3>
+          <p>Node.js, advanced DSA, and autonomous multi-agent workflows.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
