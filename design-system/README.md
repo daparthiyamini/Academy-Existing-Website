@@ -29,8 +29,11 @@ python3 design-system/build_embed.py
 | `embeds/tabs.html` | Pill switcher and level tabs |
 | `embeds/accordion.html` | FAQ |
 | `embeds/comparison.html` | Two-column comparison |
+| `embeds/placed-learners.html` | Recently placed learners reel |
 
-Open `index.html` to review the full set. Tabs and the accordion need the script from the design-system embed. Everything else is HTML and CSS.
+Open `index.html` to review the full set. Tabs, the accordion, and the placed-learners reel need the script from the design-system embed. Everything else is HTML and CSS.
+
+The placed-learners reel uses the same motion as the NIAT achievement cards: the active card straightens and scales up, and the next card stays tilted. Arrow buttons and a horizontal drag move it. Replace each reel `href` with the video URL. Drop a poster into `.nw-reel-photo` with an `img` when the reel stills are ready. The cards ship with a scene behind the type so they still read before those images are added.
 
 ## Tracking
 
